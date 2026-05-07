@@ -1,0 +1,13 @@
+@import "./theme.css";
+
+html {
+  scrollbar-gutter: stable;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.dark {
+  color-scheme: dark;
+}
