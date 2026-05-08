@@ -248,6 +248,38 @@ export default function NewtonAxiomPage() {
                 </div>
               </div>
 
+              <div className="space-y-8">
+                <h3 className="text-xs font-bold uppercase tracking-widest text-accent-main-highlight">Im Alltag</h3>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-12">
+                  <div className="space-y-4">
+                    <h4 className="text-xs font-bold uppercase tracking-widest">Schwimmen</h4>
+                    <p className="text-sm leading-relaxed opacity-60">
+                      Du drückst Wasser nach hinten, das Wasser drückt dich mit gleicher Kraft nach vorne.
+                    </p>
+                  </div>
+                  <div className="space-y-4">
+                    <h4 className="text-xs font-bold uppercase tracking-widest">Skateboard oder Rollstuhl</h4>
+                    <p className="text-sm leading-relaxed opacity-60">
+                      Wenn du dich von einer Wand abstößt, bewegst du dich weg – gleichzeitig wirkt auf die Wand die entgegengesetzte Kraft.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div className="space-y-8">
+                <h3 className="text-xs font-bold uppercase tracking-widest text-accent-main-highlight">Selbst testen</h3>
+                <div className="space-y-4 text-sm leading-relaxed opacity-60">
+                  <p>
+                    Stelle dich seitlich neben eine stabile Wand und drücke mit beiden Händen dagegen.
+                    Du übst eine Kraft auf die Wand aus – die Wand übt sofort dieselbe Kraft zurück auf dich aus.
+                  </p>
+                  <p>
+                    Auf glattem Boden (z. B. mit Socken) merkst du die Rückwirkung besonders gut:
+                    Je stärker du gegen die Wand drückst, desto stärker wirst du nach hinten geschoben.
+                  </p>
+                </div>
+              </div>
+
               {/* Credits / Footer info */}
               <div className="pt-16 border-t border-stroke grid grid-cols-2 sm:grid-cols-4 gap-8">
                 {["Damian", "Elias", "Florian", "Tobi"].map((name) => (
